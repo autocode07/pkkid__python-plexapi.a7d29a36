@@ -15,4 +15,4 @@ requests-mock==1.11.0
 sphinx==6.2.1
 sphinx-rtd-theme==1.2.2
 tqdm==4.65.0
-websocket-client==1.6.1
+websocket-client==1.9.0
